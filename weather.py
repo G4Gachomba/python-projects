@@ -5,3 +5,4 @@ if new_temperature <= cold_limit:
     print("Weather is too cold, stay inside!")
 else:
     print("Weather is warm, you can go outside")
+
